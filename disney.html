@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Midhush Comics</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background: #121212;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: #1e1e1e;
+      padding: 20px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-family: 'Bangers', cursive;
+      font-size: 2.2rem;
+      color: #ffcc00;
+      letter-spacing: 2px;
+      animation: slideIn 1s ease-out;
+    }
+
+    .youtube-link img {
+      width: 40px;
+      transition: transform 0.3s ease;
+    }
+
+    .youtube-link img:hover {
+      transform: scale(1.2);
+    }
+
+    .animated-title {
+      text-align: center;
+      font-family: 'Bangers', cursive;
+      font-size: 4rem;
+      color: #ffcc00;
+      letter-spacing: 3px;
+      margin-top: 30px;
+      animation: bounce 2s infinite;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 80px 20px 60px;
+      background: linear-gradient(to right, #2c2c2c, #1a1a1a);
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .hero h1 {
+      font-family: 'Bangers', cursive;
+      font-size: 2.5rem;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #ccc;
+    }
+
+    .comics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .comic {
+      background: #2a2a2a;
+      border-radius: 10px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      animation: popUp 0.8s ease forwards;
+    }
+
+    .comic:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    }
+
+    .comic img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+
+    .comic-info {
+      padding: 15px;
+    }
+
+    .comic-info h3 {
+      margin: 0 0 10px;
+      color: #ffcc00;
+    }
+
+    .comic-info p {
+      font-size: 0.9rem;
+      color: #bbb;
+    }
+
+    footer {
+      background: #1e1e1e;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #888;
+    }
+
+    @keyframes slideIn {
+      from { transform: translateX(-100px); opacity: 0; }
+      to { transform: translateX(0); opacity: 1; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes popUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header with logo and YouTube link -->
+  <header>
+    <div class="logo">ComicVerse</div>
+    <a class="youtube-link" href="https://youtube.com/@indiancomics-843?si=hRFcSJBwkbuP50q2" target="_blank">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg" alt="YouTube Logo" />
+    </a>
+  </header>
+
+  <!-- Animated Title -->
+  <div class="animated-title">MIDHUSH COMICS</div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Explore the World of Comics</h1>
+    <p>Best Comics For Sale | Adventure • Action • Fantasy</p>
+  </section>
+
+  <!-- Comics for Sale Section -->
+  <section class="comics">
+    <div class="comic">
+      <img src="https://via.placeholder.com/400x300?text=Comic+1" alt="Comic 1">
+      <div class="comic-info">
+        <h3>Galactic Warriors</h3>
+        <p>Join the cosmic battle to save the universe in this action-packed issue.</p>
+      </div>
+    </div>
+
+    <div class="comic">
+      <img src="https://via.placeholder.com/400x300?text=Comic+2" alt="Comic 2">
+      <div class="comic-info">
+        <h3>Shadow Ninjas</h3>
+        <p>Stealth, secrets, and showdowns await in the city of shadows.</p>
+      </div>
+    </div>
+
+    <div class="comic">
+      <img src="https://via.placeholder.com/400x300?text=Comic+3" alt="Comic 3">
+      <div class="comic-info">
+        <h3>Monster Hunters</h3>
+        <p>A team of fearless hunters take on the world’s wildest beasts.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Midhush Comics. All rights reserved.
+  </footer>
+
+</body>
+</html>
